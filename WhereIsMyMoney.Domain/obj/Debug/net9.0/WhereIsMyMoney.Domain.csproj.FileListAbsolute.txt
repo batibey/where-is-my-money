@@ -1,0 +1,12 @@
+/Users/mustafabati/Desktop/WhereIsMyMoney/WhereIsMyMoney.Domain/bin/Debug/net9.0/WhereIsMyMoney.Domain.deps.json
+/Users/mustafabati/Desktop/WhereIsMyMoney/WhereIsMyMoney.Domain/bin/Debug/net9.0/WhereIsMyMoney.Domain.dll
+/Users/mustafabati/Desktop/WhereIsMyMoney/WhereIsMyMoney.Domain/bin/Debug/net9.0/WhereIsMyMoney.Domain.pdb
+/Users/mustafabati/Desktop/WhereIsMyMoney/WhereIsMyMoney.Domain/obj/Debug/net9.0/WhereIsMyMoney.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mustafabati/Desktop/WhereIsMyMoney/WhereIsMyMoney.Domain/obj/Debug/net9.0/WhereIsMyMoney.Domain.AssemblyInfoInputs.cache
+/Users/mustafabati/Desktop/WhereIsMyMoney/WhereIsMyMoney.Domain/obj/Debug/net9.0/WhereIsMyMoney.Domain.AssemblyInfo.cs
+/Users/mustafabati/Desktop/WhereIsMyMoney/WhereIsMyMoney.Domain/obj/Debug/net9.0/WhereIsMyMoney.Domain.csproj.CoreCompileInputs.cache
+/Users/mustafabati/Desktop/WhereIsMyMoney/WhereIsMyMoney.Domain/obj/Debug/net9.0/WhereIsMyMoney.Domain.sourcelink.json
+/Users/mustafabati/Desktop/WhereIsMyMoney/WhereIsMyMoney.Domain/obj/Debug/net9.0/WhereIsMyMoney.Domain.dll
+/Users/mustafabati/Desktop/WhereIsMyMoney/WhereIsMyMoney.Domain/obj/Debug/net9.0/refint/WhereIsMyMoney.Domain.dll
+/Users/mustafabati/Desktop/WhereIsMyMoney/WhereIsMyMoney.Domain/obj/Debug/net9.0/WhereIsMyMoney.Domain.pdb
+/Users/mustafabati/Desktop/WhereIsMyMoney/WhereIsMyMoney.Domain/obj/Debug/net9.0/ref/WhereIsMyMoney.Domain.dll

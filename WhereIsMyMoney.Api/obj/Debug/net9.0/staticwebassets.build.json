@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "ql+yD+z36G+MaUG7dZF7X3ji9JICBZL3eR7U4LdO3a0=",
+  "Source": "WhereIsMyMoney.Api",
+  "BasePath": "_content/WhereIsMyMoney.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

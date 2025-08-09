@@ -1,0 +1,6 @@
+@WhereIsMyMoney.Api_HostAddress = http://localhost:5167
+
+GET {{WhereIsMyMoney.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
